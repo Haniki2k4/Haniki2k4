@@ -1,8 +1,8 @@
 {
   "login": "Haniki2k4",
-  "level": 7,
-  "overall": "A",
-  "overallPercentile": 0.9392117670930706,
+  "level": 8,
+  "overall": "S",
+  "overallPercentile": 0.9421234982785955,
   "layout": "custom",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 257,
-      "rank": "B",
-      "percentile": 0.8564811864812613
+      "value": 329,
+      "rank": "A",
+      "percentile": 0.8895588845891229
     },
     {
       "code": "AGI",
@@ -48,7 +48,43 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "level",
+      "subject": "Level",
+      "from": "7",
+      "to": "8",
+      "at": "2026-12-21T23:32:36.816Z"
+    },
+    {
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "A",
+      "to": "S",
+      "at": "2026-12-21T23:32:36.816Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "STR",
+      "from": "B",
+      "to": "A",
+      "at": "2026-12-21T23:32:36.816Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "weekend-warrior",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-21T23:32:36.816Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "berserker",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-21T23:32:36.816Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +104,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 257
+      "value": 329
     },
     {
       "id": "unbroken",
@@ -87,8 +123,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 1,
-      "value": 29
+      "tier": 2,
+      "value": 31
     },
     {
       "id": "gate-opener",
@@ -137,8 +173,8 @@
     },
     {
       "id": "berserker",
-      "tier": 1,
-      "value": 28
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "diligent",
@@ -178,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 0,
@@ -472,11 +513,6 @@
         "date": "2026-10-22",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-21",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 0,
@@ -493,5 +529,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-20T20:34:15.784Z"
+  "syncedAt": "2026-12-21T23:32:36.816Z"
 }
